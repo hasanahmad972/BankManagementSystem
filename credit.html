@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="credit.css">
+</head>
+<body>
+    <div class="first">BANK MANAGEMENT SYSYTEM</div>
+    <div class="second">
+        <nav class="nav">
+            <div class=" child logo">Hello, XYZ</div>
+            <div class="child nav-links">
+                <li ><a href="user_login1.html"  >Home</a></li>
+                <li><a href="newaccount.html" >New Account</a></li>
+                <li><a href="transfer.html">Transfer</a></li>
+                <li><a href="debit.html">Debit</a></li>
+                <li class="currentpage"><a href="credit.html">Credit</a></li>
+                <li><a href="checkbalance.html">Check Balance</a></li>
+                <li><a href="tranHistory.html">Transaction History</a></li>
+                <li><a href="changePass.html">Change Password</a></li>
+               </ul>
+            </div>
+        </nav>
+    </div>
+    <div class="third">
+        <img src="assets/home.jpg" alt="banking System photo" >
+        <div class="form">
+            <form class="f1" action="credit">
+                <div class="form-group">
+                    <label for="Ac no">Enter Account no.</label>
+                    <input type="text" id="name" name="name" required>
+                 </div>
+                 <div class="form-group">
+                    <label for="Amount">AMOUNT</label>
+                    <input type="text" id="Amount" name="Amount"  placeholder="Enter amount to be credited">
+                 </div>
+                 <div class="form-group">
+                    <input type="submit" id="submit" value="Credit"  >
+                 </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+   <link rel="stylesheet" href="signup.css">
+</head>
+
+<body>
+
+
+   <div class="first">BANK MANAGEMENT SYSYTEM</div>
+   <div class="second">
+      <nav class="nav">
+         <div class=" child logo">State Bank Of India</div>
+         <div class="child nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li class="currentpage"><a href="signup.html">Sign Up</a></li>
+            <li><a href="">Contact Us</a></li>
+            </ul>
+         </div>
+      </nav>
+   </div>
+
+   <div class="third">
+      <img src="assets/home.jpg" alt="banking System photo" class="img1">
+      <div class="form">
+         <form class="f1" id="f1" action="register-user" method="post">
+            <div class="form-group">
+               <label for="name">User Name</label>
+               <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+               <label for="Createpassword">Create Password</label>
+               <input type="password" id="Createpassword" name="Createpassword" required>
+            </div>
+            <div class="form-group">
+               <label for="email">E-mail</label>
+               <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+            </div>
+            <div class="form-group">
+               <label for="contactno">Contact No</label>
+               <input type="tel" id="contactno" name="contactno" pattern="[0-9]{10}" placeholder="Enter 10 digit no"
+                  required>
+            </div>
+            <div class="form-group">
+               <input type="submit" id="submit" value="Register" >
+            </div>
+
+
+         </form>
+      </div>
+
+   </div>
+   
+
+</body>
+
+</html>

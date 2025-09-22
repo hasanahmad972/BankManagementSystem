@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+    <div class="first">BANK MANAGEMENT SYSYTEM</div>
+    <div class="second">
+        <nav class="nav">
+            <div class=" child logo">State Bank Of India</div>
+            <div class="child nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li class="currentpage"><a href="login.html">Login</a></li>
+                <li><a href="signup.html">Sign Up</a></li>
+                <li><a href="">Contact Us</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+    <div>
+        <div class="third">
+            <img src="assets/home.jpg" alt="banking System photo" class="img1">
+            <div class="form">
+                <form class="f1" action="login-user" method="post">
+                    <div class="form-group">
+                        <label for="User-type">User Type</label>
+                        <select id="User-type" name="User-type" required>
+                            <option value="">Select Type</option>
+                            <option value="User">User</option>
+                            <option value="Admin">Admin</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="name">User Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="submit" id="submit" value="Login" >
+                     </div>
+                </form>
+            </div>
+
+        </div>
+      
+
+</body>
+
+</html>

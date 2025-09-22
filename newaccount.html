@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Account</title>
+    <link rel="stylesheet" href="newaccount.css">
+</head>
+<body>
+    <div class="first">BANK MANAGEMENT SYSTEM</div>
+    <div class="second">
+        <nav class="nav">
+            <div class="child logo">Hello, <span id="username"></span>!</div>
+            <div class="child nav-links">
+                <li><a href="user_login1.html">Home</a></li>
+                <li class="currentpage"><a href="newaccount.html">New Account</a></li>
+                <li><a href="transfer.html">Transfer</a></li>
+                <li><a href="debit.html">Debit</a></li>
+                <li><a href="credit.html">Credit</a></li>
+                <li><a href="checkbalance.html">Check Balance</a></li>
+                <li><a href="tranHistory.html">Transaction History</a></li>
+                <li><a href="changePass.html">Change Password</a></li>
+            </div>
+        </nav>
+    </div>
+
+    <div class="third">
+        <img src="assets/home.jpg" alt="banking System photo">
+        <div class="form">
+            <form class="f1" id="f1" action="newacc" method="post">
+                <div class="form-group">
+                    <label for="name">User Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="AdharNo">ADHAR NO</label>
+                    <input type="text" id="AdharNo" name="AdharNo" maxlength="12" pattern="\d{12}" placeholder="Enter your adhar no">
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="contactno">Contact No</label>
+                    <input type="tel" id="contactno" name="contactno" pattern="[0-9]{10}" placeholder="Enter 10 digit no" required>
+                </div>
+                <div class="form-group">
+                    <label for="fathername">Father Name</label>
+                    <input type="text" id="fathername" name="fathername" required>
+                </div>
+                <div class="form-group">
+                    <label for="account_type">Account Type</label>
+                    <select name="account_type" id="account_type" required>
+                        <option value="">Select Type</option>
+                        <option value="Saving">Saving</option>
+                        <option value="Current">Current</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="submit-balance">Submit Balance</label>
+                    <input type="number" id="submit-balance" name="submit-balance" min="500" required>
+                </div>
+                <div class="form-group">
+                    <label for="gender">Gender</label>
+                    <select name="gender" id="gender" required>
+                        <option value="">Select Gender</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="other">Others</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <input type="submit" id="submit" value="Create">
+                </div>
+            </form>
+        </div>
+    </div>
+
+    
+        
+</body>
+</html>
+

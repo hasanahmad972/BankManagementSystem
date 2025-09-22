@@ -1,0 +1,122 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: black;
+    overflow: hidden;
+    position: relative;
+}
+.first{
+    color: rgb(52, 38, 212);
+    background-color: rgb(73, 126, 148);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 100vw;
+    font-size: 50px;
+    font-weight: bolder;
+    
+}
+.nav{
+   
+    display: flex;
+    background-color: blue;
+   
+}
+.child{
+    width: 50%;
+    
+    padding: 10px;
+}
+.logo{
+    font-size: 50px;
+    font-weight: bolder;
+}
+.nav-links{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    padding-right:100px ;
+     
+    
+}
+.nav-links li{
+list-style-type: none;
+padding-left: 70px;
+font-size: 25px;
+padding-right: 5px;
+
+
+}
+.nav-links a{
+    color: white;
+    text-decoration:none;
+ }
+.nav-links a:hover{
+       color: black;
+       text-decoration: underline;
+ }
+ .third{
+    position: relative;
+ }
+.third img{
+      
+      width: 100vw;
+ }
+ .currentpage{
+    background-color: rgb(28, 55, 78);
+    border: 2px solid black;
+    border-radius: 5px;
+}
+.currentpage a{
+    padding-right:45px;
+}
+.form{
+    height: 500px;
+    width: 400px;
+    position: absolute;
+    top: 50px;
+    right: 300px;
+}
+.form-group{
+    margin-bottom: 25px;
+}
+.form-group label{
+    display: block;
+    margin-bottom: 7px;
+    font-weight: 800;
+    color: white;
+
+}
+.form-group input{
+    width: 100%;
+    padding:10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+
+}
+.form-group input:focus{
+    border-color: #077bff;
+    outline: none;
+    border: 2px solid #007bff ;
+    border-radius: 5px;
+}
+input[type="submit"]{
+    background-color: #007bff;
+    color: wheat;
+    padding: 12px;
+    width: 100%;
+    background-origin: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: border-color 0.3s ease;
+
+}
+input[type="submit"]:hover{
+    background-color: #0056b3;
+}
